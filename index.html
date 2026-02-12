@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Askim 💘</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- Gate -->
+    <section class="gate" id="gate">
+        <div class="card">
+            <h1>Veux-tu être ma chérie pour ce saint-valentin ? 💘</h1>
+            <p class="sub">Choisis bien… 😌</p>
+
+            <div class="btnRow">
+                <button class="oui" id="ouiBtn" type="button">
+                    <span id="ouiText">Oui</span>
+                </button>
+                <button class="non" id="nonBtn" type="button">Non</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main site (hidden until Oui) -->
+    <main id="main">
+        <div class="wrap">
+            <section class="hero">
+                <h2 class="title">Yesss 💖</h2>
+                <p class="lead">Bienvenue sur ton mini-site de Saint-Valentin.</p>
+            </section>
+
+            <!-- gifs-->
+            <div class="bg-gifs">
+                <img src="gifs/i-love-you-gif-1.gif" class="bg-gif gif1" alt="">
+                <img src="gifs/love-gif.gif" class="bg-gif gif2" alt="">
+                <img src="gifs/mwah.gif" class="bg-gif gif3" alt="">
+                <img src="gifs/cat.gif" class="bg-gif gif4" alt="">
+            </div>
+
+
+            <!-- Reconsider + selection underneath -->
+            <section class="reconsider-wrap">
+                <section class="reconsider">
+                    <p class="reconsider-text">Des changements d’avis? 😒</p>
+                    <button class="reconsider-btn" id="reconsiderBtn" type="button">Oui</button>
+                </section>
+
+                <section class="pick">
+                    <h3 class="pick-title">Choisis nos activités pour Saint-Valentin 💖</h3>
+                    <p class="pick-sub">Coche ce qui te donne envie bb 😌</p>
+
+                    <div class="pick-list">
+                        <label class="pick-item">
+                            <input type="checkbox">
+                            <span class="box" aria-hidden="true"></span>
+                            <span class="text">🎮 Jouer a des jeux 🤩</span>
+                        </label>
+
+                        <label class="pick-item">
+                            <input type="checkbox">
+                            <span class="box" aria-hidden="true"></span>
+                            <span class="text">🎥 Regarder un film a 2 😏</span>
+                        </label>
+
+                        <label class="pick-item">
+                            <input type="checkbox">
+                            <span class="box" aria-hidden="true"></span>
+                            <span class="text">🍝 Cuissiner a deux 😍</span>
+                        </label>
+
+                        <label class="pick-item">
+                            <input type="checkbox">
+                            <span class="box" aria-hidden="true"></span>
+                            <span class="text">🎧 Créer une playlist ensemble 🎵</span>
+                        </label>
+
+                        <label class="pick-item">
+                            <input type="checkbox">
+                            <span class="box" aria-hidden="true"></span>
+                            <span class="text">😳 Du temps privé a deux 😏</span>
+                        </label>
+                    </div>
+                </section>
+            </section>
+        </div>
+        <section class="memory">
+            <h3 class="memory-title">Nos souvenirs 💗</h3>
+            <p class="memory-sub">Appuye dessus pour voir la surprise.</p>
+
+            <div class="memory-grid" id="memoryGrid">
+                <button class="memory-box" type="button" data-video="videos/Wshhh.mp4"
+                    data-title="Wshhh mijn harennn 👓" data-desc="Il est trop beau gosse celui-la 😍">
+                    1
+                </button>
+
+                <button class="memory-box" type="button" data-img="img/Insta.png" data-title="🫶 l'amour toujours ❤️"
+                    data-desc="Notre amour ce situe partout 🥰">
+                    2
+                </button>
+
+                <button class="memory-box" type="button" data-img="img/Lovee.jpg" data-title="🧸 Musée pixar 🪄"
+                    data-desc="Waar is Zeynep?? 🤔">
+                    3
+                </button>
+
+                <button class="memory-box" type="button" data-video="videos/Particia.mp4" data-title="I ❤️ Afra 🚁"
+                    data-desc="Faut plus faire des choses pareil mon coeur 😘">
+                    4
+                </button>
+
+                <button class="memory-box" type="button" data-video="videos/Kabuki.mp4"
+                    data-title="MACIEJ !! Ik heb zin in sushiii 🍣" data-desc="70 balles 🥲">
+                    5
+                </button>
+
+                <button class="memory-box" type="button" data-img="img/Noelll.jpg"
+                    data-title="Gare de l'ouest, Gare de l'ouest, gare de gare de l'ouest 🎵⭐"
+                    data-desc="Marriage a la Grande place bb oublie pas 😏">
+                    6
+                </button>
+
+                <button class="memory-box" type="button" data-img="img/yeah girl.jpg" data-title="Slayyyy 😜"
+                    data-desc="Girlllll 💅">
+                    7
+                </button>
+
+                <button class="memory-box" type="button" data-video="videos/Hes.mp4"
+                    data-title="Vous avez jamais connu la hes les gars 😤" data-desc="on mange biennnn cherie 🥴">
+                    8
+                </button>
+            </div>
+            <div class="memory-reveal" id="memoryReveal">
+                <img class="memory-img" id="memoryImg" alt="">
+
+                <video class="memory-video" id="memoryVideo" muted playsinline controls></video>
+
+                <div class="memory-text">
+                    <h4 class="memory-h" id="memoryH">Clique une case bb✨</h4>
+                    <p class="memory-p" id="memoryP">La photo ou la vidéo apparaîtra ici.</p>
+                </div>
+            </div>
+        </section>
+        <section class="folder">
+            <h4 class="folder-title">Ta vidéo personnelle 💖</h4>
+            <div class="folder-stack">
+                <button class="folder-box" type="button" data-folder-video="videos/VideoSchatje.mp4"
+                    aria-expanded="false">
+                    <img class="folder-img" src="img/Afra.png" alt="Folder">
+                </button>
+
+                <div class="folder-video-slot" hidden></div>
+            </div>
+        </section>
+
+        <section class="reasons">
+            <h3 class="reasons-title">Les raisons de pourquoi je t'aime bb 💖</h3>
+            <p class="reasons-sub">Appuie et je te dis une raison bb 😘</p>
+
+            <div class="reasons-card">
+                <p id="reasonText" class="reason-text">Clique sur le bouton chou 😌</p>
+
+                <div class="reasons-actions">
+                    <button id="reasonBtn" class="oui" type="button">ICI CHERIE 😠</button>
+                </div>
+            </div>
+        </section>
+
+        <div id="eggOverlay" class="egg-overlay" hidden>
+            <div class="egg-card" role="dialog" aria-modal="true">
+                <h3 class="egg-title">💗 Surprise secrète pour ma cherie💗</h3>
+                <p class="egg-text">Mon amour, je t'écris ce texte purement pour mon amour envers toi. Il n'y a pas d'ia, pas de sites qui m'aident a écrire ce que je vais écrire la maintenant.</p>
+                <p class="egg-text">Cherie, je voulais te dire que tu est la meuilleure chose qui m'es t'arriver dans ma vie. Tout les moments qu'on passe ensmeble me remplissent le coeur que avec de la joie et de plus en plus d'amour envers toi cherie. J'avais jamais cru que je receverais un miracle comme toi, tu es ma motivation et tu es ma raison de pourquoi je continue. Je te donne toujours 200% de moi parce que tu le mérite bb sache le. Ta beauté, ta personalité juste tout de toi j'adore. Toutes les actes d'amour que tu as fait pour moi resteront jusqu'a que je meurs. Je suis plus que sur a propos du fait que j'ai envie de te marié, jusqu'a la fin de ma vie je veux rester avec toi ma cherie. Même si parfois on se dispute ou qu'on se fache l'un sur l'autre je t'aime toujours de la même manière chaque jour et chaque nuit.</p>
+                <p class="egg-text">Tu es mon miracle, ma joie, ma motivation et mon amour éternelle, je t'aime cherie ❤️</p>
+                <button id="eggClose" class="egg-close oui" type="button">Fermer le secret 😘</button>
+            </div>
+        </div>
+        <!--love meter-->
+        <div class="love-meter-wrapper">
+            <div class="love-meter-card">
+                <h3>Combien m'aime tu cherie? 💖</h3>
+
+                <div class="love-meter">
+                    <div class="love-progress" id="loveProgress"></div>
+                </div>
+
+                <span class="love-percentage" id="lovePercentage">0%</span>
+
+                <input type="range" min="0" max="100" value="0" class="love-slider" id="loveSlider">
+            </div>
+        </div>
+
+        <div id="love-heart-container"></div>
+
+        <div class="conclusion">
+            <h3 class="conclusion-title">Pour conclure ce site chou.. ⭐</h3>
+            <p class="sub">Trouve le code secret pour une surprise cherie 🥰</p>
+            <p class="sub">Quelques indices pour t'aider cherie 😜</p>
+            <ul class="sub">
+                <li>Le code consiste de 4 chiffres 🤔</li>
+                <li>C'est une date très importante pour nous deux 📅</li>
+                <li>Ca c'est passé aux Pays-Bas 🌍</li>
+                <li>Tu m'as donné quelque-chose qui est relié au code 🪄</li>
+            </ul>
+        </div>
+    </main>
+</body>
+
+</html>
